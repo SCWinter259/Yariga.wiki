@@ -2,6 +2,8 @@
 
 Yariga is a real-estate CRUD app, made using MERN stack and Refine. Users (real-estate agents) can login using Google login, create and delete properties, and view a beautiful dashboard.
 
+Demo: [Youtube](https://youtu.be/ReEFg868ViM)
+
 # Acknowledgement
 
 Most of the app follows the code in these folders:
